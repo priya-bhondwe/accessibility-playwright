@@ -27,7 +27,7 @@ A React login application demonstrating accessibility best practices and automat
 
 ## Installation
 
-```bash
+```bash 
 npm install
 ```
 
